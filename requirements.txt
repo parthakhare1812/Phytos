@@ -1,0 +1,9 @@
+# requirements.txt
+
+numpy
+pygame
+numba
+matplotlib
+opencv-python
+scipy
+pytest
